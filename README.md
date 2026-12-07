@@ -1,5 +1,7 @@
 # Hi, I'm yangdw2024 👋
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6247--4924-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-6247-4924)
+
 Graduate researcher in **Organic Photovoltaics (OPV / OSC)** and independent systems engineer building two intersecting open-source stacks:
 
 1. **Computational Chemistry & HPC Tooling** — modernizing quantum chemistry solvers, GPU molecular visualization, wavefunction analysis, and cluster workflows in **Rust / CUDA / Python / TypeScript**.

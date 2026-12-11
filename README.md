@@ -2,6 +2,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--6247--4924-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-6247-4924)
 [![Zenodo Archive](https://img.shields.io/badge/Zenodo-23_Software_DOIs-1682D4?logo=zenodo&logoColor=white)](https://zenodo.org/search?q=creators.orcid%3A%220009-0006-6247-4924%22)
+[![Interactive Ecosystem Hub](https://img.shields.io/badge/Project_Websites-28_Live_Sites-2563EB?logo=githubpages&logoColor=white)](https://yangdw2024.github.io/agy-marketplace/)
 
 Graduate researcher in **Organic Photovoltaics (OPV / OSC)** and independent systems engineer building two intersecting open-source stacks:
 
